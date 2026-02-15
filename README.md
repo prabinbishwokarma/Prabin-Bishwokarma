@@ -51,35 +51,25 @@ Cloud Security:   AWS Security, Azure Security Center
 
 ## 🚀 Featured Security Projects
 
-### 🔍 [Threat Intelligence Aggregator](https://github.com/prabinbishwokarma/threat-intel-aggregator)
-Automated Python tool for collecting and correlating IOCs from multiple threat intelligence feeds
-- Aggregates data from AlienVault OTX, abuse.ch, Tor exit nodes
-- Generates actionable reports in CSV/JSON formats
-- Auto-generates firewall blocking rules
-- **Tech Stack:** Python, REST APIs, Pandas
+### 🔐 [Password Strength Checker](https://github.com/prabinbishwokarma/password-strength-checker)
+Advanced password security analyzer with breach detection and entropy calculation
+- **Tech Stack:** Python, Have I Been Pwned API, Colorama
+- **Features:** Complexity analysis, breach checking, crack time estimation, pattern detection
+- **Skills Demonstrated:** API integration, security analysis, OOP, error handling
 
-### 📊 [Security Log Analyzer](https://github.com/prabinbishwokarma/security-log-analyzer)
-Pattern detection engine for identifying security threats in system logs
-- Detects brute force attacks, SQL injection attempts, port scans
-- Generates security incident reports with risk scoring
-- Exports IP blocklists for firewall integration
-- **Tech Stack:** Python, Regex, Security Analytics
+Password Strength Checker
+Feb 2026
 
-### 🎯 [Phishing Email Analyzer](https://github.com/prabinbishwokarma/phishing-analyzer)
-Automated analysis tool for detecting phishing campaigns
-- Header analysis and SPF/DKIM/DMARC validation
-- URL reputation checking and malicious link detection
-- Attachment hash verification against threat databases
-- **Tech Stack:** Python, OSINT APIs, Email Parsing
+- Developed advanced password security analyzer with Python
+- Integrated Have I Been Pwned API for breach detection (600M+ passwords)
+- Implemented entropy calculation and crack time estimation
+- Achieved 100-point strength scoring system with pattern detection
+- Open source project with professional documentation
 
-### 🔐 [Network Security Scanner](https://github.com/prabinbishwokarma/network-scanner)
-Defensive security tool for network asset discovery and vulnerability identification
-- Automated port scanning and service enumeration
-- CVE matching and vulnerability reporting
-- Asset inventory management
-- **Tech Stack:** Python, Nmap, Security APIs
+Link: https://github.com/prabinbishwokarma/password-strength-checker
 
----
+Skills: Python • Cybersecurity • API Integration • Security Analysis
+```
 
 ## 📚 Certifications & Training
 
